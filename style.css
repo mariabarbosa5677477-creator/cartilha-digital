@@ -1,0 +1,36 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body, html{
+    height: 100%;
+    font-family: 'Roboto', sans-serif;
+    overflow: hidden;
+}
+
+.container-principal{
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(135deg, #C026D3 0%, #3B1260 100%);;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.onda-topo{
+     position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    line-height: 0;
+}
+
+.onda-topo svg{
+    width: 100%;
+    height: auto;
+}
+
